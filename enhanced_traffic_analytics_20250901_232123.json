@@ -1,0 +1,25 @@
+{
+    "session_info": {
+        "total_vehicles": 4,
+        "total_frames": 1111,
+        "total_runtime": 105.90515208244324,
+        "calibrated": true,
+        "pixels_per_meter": 53.230156991370976
+    },
+    "vehicle_distribution": {
+        "car": 3,
+        "truck": 1,
+        "bus": 0,
+        "motorbike": 0
+    },
+    "hourly_counts": {
+        "23": {
+            "car": 3,
+            "truck": 1
+        }
+    },
+    "performance_stats": {
+        "avg_processing_time": 0.07049281532699997,
+        "avg_fps": 14.185842845986924
+    }
+}

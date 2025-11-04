@@ -1,0 +1,5 @@
+timestamp,vehicle_id,vehicle_class,speed_kmh,position_x,position_y,frame_number,calibration_ppm,hour,minute,second,speed_category,size_category,seconds_since_start,detection_sequence
+2025-09-01 23:20:35.887898,69,car,9.21,117,419,615,53.23,23,20,35,slow,medium,58.467069,1
+2025-09-01 23:20:40.825300,70,car,10.79,1006,418,667,53.23,23,20,40,slow,medium,63.404471,2
+2025-09-01 23:20:55.156066,64,truck,5.94,764,418,824,53.23,23,20,55,slow,large,77.735237,3
+2025-09-01 23:21:14.585544,39,car,19.84,766,421,1038,53.23,23,21,14,slow,medium,97.164715,4
